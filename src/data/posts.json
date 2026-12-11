@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "category": "Technology",
+    "description": "Learn the basics of React.",
+    "author": "Rahul"
+  },
+  {
+    "id": 2,
+    "title": "HTML and CSS Basics",
+    "category": "Web Development",
+    "description": "Learn HTML and CSS.",
+    "author": "Amit"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript for Beginners",
+    "category": "Programming",
+    "description": "Learn JavaScript fundamentals.",
+    "author": "Priya"
+  },
+  {
+    "id": 4,
+    "title": "Understanding React Props",
+    "category": "Technology",
+    "description": "Learn React props.",
+    "author": "Neha"
+  },
+  {
+    "id": 5,
+    "title": "Responsive Website Design",
+    "category": "Web Development",
+    "description": "Learn responsive design.",
+    "author": "Rohan"
+  },
+  {
+    "id": 6,
+    "title": "Getting Started with Python",
+    "category": "Programming",
+    "description": "Learn Python basics.",
+    "author": "Anjali"
+  }
+]
